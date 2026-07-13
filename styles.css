@@ -1,0 +1,19 @@
+/* =========================================
+   1. ROOT FONTS ONLY (NO VARIABLES)
+   ========================================= */
+
+/* Body Font - Inter */
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    padding-top: 100px;
+    line-height: 1.6;
+}
+
+/* Headings Font - Satoshi */
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Satoshi", sans-serif;
+    color: #0f172a;
+    font-weight: 700;
+}
